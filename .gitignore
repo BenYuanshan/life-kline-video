@@ -1,0 +1,16 @@
+__pycache__/
+output/
+previews/
+*.mp4
+*.wav
+
+assets/bgm.aac
+
+.env
+.env.*
+.venv/
+*.pyc
+*.aac
+*.mp3
+*.m4a
+*.flac
